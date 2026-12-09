@@ -9,7 +9,7 @@ export default function Document() {
           rel="stylesheet"
         />
       </Head>
-      <body className="flex flex-col items-center justify-center min-h-screen overflow-x-hidden font-sans font-normal bg-gradient-to-tr from-white via-zinc-900/5 to-white">
+      <body className="flex flex-col items-center justify-center min-h-screen overflow-x-clip font-sans font-normal bg-gradient-to-tr from-white via-zinc-900/5 to-white">
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
