@@ -150,21 +150,41 @@ export default function Home({ allProjectsData }) {
                       Featured
                     </span>
                   </div>
-                  <a href="https://ditto.macx.im/" target="_blank" rel="noopener noreferrer" className="block transition-transform hover:-translate-y-1">
-                    <h3 className="mb-3 text-2xl font-bold text-zinc-100">Ditto</h3>
-                    <p className="text-lg leading-relaxed text-zinc-400 max-w-2xl">
-                      A design-to-code practice space built on deliberate reproduction.
-                      Each study is a faithful rebuild of an existing design — an exercise
-                      in seeing, measuring, and internalizing the rules of rhythm, contrast,
-                      and craft.
-                    </p>
-                    <div className="flex items-center gap-2 mt-6 font-medium text-white">
-                      <span>View Project</span>
-                      <svg className="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                      </svg>
-                    </div>
-                  </a>
+                  <div className="space-y-10">
+                    {[
+                      {
+                        title: "Tonefold",
+                        url: "https://tonefold.app/",
+                        description:
+                          "Turns one idea, article or transcript into native posts for LinkedIn, X, Instagram, Facebook, YouTube and more — written in a brand's own voice. Drafts go through human review, get branded graphics designed in the app, then publish or schedule straight to each platform.",
+                      },
+                      {
+                        title: "Ditto",
+                        url: "https://ditto.macx.im/",
+                        description:
+                          "A design-to-code practice space built on deliberate reproduction. Each study is a faithful rebuild of an existing design — an exercise in seeing, measuring, and internalizing the rules of rhythm, contrast, and craft.",
+                      },
+                    ].map((project) => (
+                      <a
+                        key={project.title}
+                        href={project.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block transition-transform group/item hover:-translate-y-1"
+                      >
+                        <h3 className="mb-3 text-2xl font-bold text-zinc-100">{project.title}</h3>
+                        <p className="text-lg leading-relaxed text-zinc-400 max-w-2xl">
+                          {project.description}
+                        </p>
+                        <div className="flex items-center gap-2 mt-6 font-medium text-white">
+                          <span>View Project</span>
+                          <svg className="w-4 h-4 transition-transform group-hover/item:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                          </svg>
+                        </div>
+                      </a>
+                    ))}
+                  </div>
                 </div>
               </div>
 
